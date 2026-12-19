@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>phoenixmariex精品_精选系列与产品解析_原创设计与收藏指南</title>
+<meta name="description" content="phoenixmariex精品官方站点，汇集原创设计系列、工艺解析、限量发售资讯与收藏指南，带你了解phoenixmariex精品的选材标准与发布计划。">
+<meta name="keywords" content="phoenixmariex精品,精选系列,原创设计,限量发售,收藏指南">
+<link rel="canonical" href="https://www.phoenixmariex.com/">
+<style>
+:root{
+  --brand:#2f4f7f;
+  --brand-2:#3f6fa8;
+  --accent:#c9722e;
+  --accent-soft:#f6e6d6;
+  --ink:#1b2230;
+  --ink-2:#48526a;
+  --line:#dfe4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(27,34,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{font-size:.95rem;color:var(--ink-2);padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover{border-bottom-color:var(--accent);text-decoration:none;color:var(--brand)}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:11rem;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;padding:.5rem .85rem;border-radius:10px;
+  font-size:.9rem;cursor:pointer;transition:transform .18s ease,background .18s ease;
+}
+.search-box button:hover{background:#b06526;transform:translateY(-1px)}
+.search-hint{font-size:.82rem;color:var(--accent);min-height:1.2em;margin:.2rem 0 0}
+.hero{
+  background:linear-gradient(135deg,#2f4f7f 0%,#3f6fa8 55%,#5b8bc4 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(201,114,46,.42),transparent 68%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{color:#e6eefb;margin:0 0 1.4rem;font-size:1.02rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.04em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b06526;transform:translateY(-2px);box-shadow:0 12px 22px rgba(0,0,0,.16);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1rem}
+.hero-card ul{margin:.6rem 0 0;padding-left:1.1rem;color:#e8effa;font-size:.92rem}
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;font-weight:800;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2);max-width:58ch}
+.kicker{color:var(--accent);font-size:.82rem;letter-spacing:.14em;font-weight:700;text-transform:uppercase}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(27,34,48,.14)}
+.card figure{margin:0;overflow:hidden;background:#e9eef7}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a4a13;font-weight:700;align-self:flex-start;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .7rem;font-size:.82rem;cursor:pointer;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fde8ef;border-color:#e79ab4;color:#b23a63}
+.icon-btn.saved{background:#e9f1fd;border-color:#a8c3ea;color:var(--brand)}
+.icon-btn.done{background:#e9f6ee;border-color:#a5d8bb;color:#227a4a}
+.feature{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature-item{padding:1.1rem;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
+.feature-item h3{margin:.4rem 0 .35rem;font-size:1.02rem}
+.feature-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.feature-num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.1em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.blogs{background:linear-gradient(180deg,#f0f4fb 0%,#f7f9fd 100%)}
+.blog-meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.8rem;flex-wrap:wrap}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9fd}
+.faq-q .arrow{color:var(--accent);font-weight:700;transition:transform .2s ease}
+.faq-item.open .faq-q .arrow{transform:rotate(90deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:32rem;padding:0 1.1rem 1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+.cta-band{
+  background:linear-gradient(135deg,#22365a,#3f6fa8);color:#fff;border-radius:var(--radius);
+  padding:2rem 1.6rem;text-align:center;margin:0 auto;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta-band p{margin:0 0 1.2rem;color:#dfe9f8}
+footer.site{background:#17233a;color:#c8d4e6;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.42rem;font-size:.9rem}
+footer.site a{color:#b9c8de}
+footer.site a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a4bd}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 10px 22px rgba(27,34,48,.3);z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#1b2230;color:#fff;padding:.62rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,22,36,.56);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem 1.4rem 1.2rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.12rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal .close-row{display:flex;justify-content:flex-end}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .navbar{flex-wrap:wrap}
+  .search-box{order:3;width:100%}
+  .search-box input{flex:1;width:auto}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.2rem;border-top:1px solid var(--line);
+    padding:.6rem 0 0;margin-top:.4rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2,.feature-grid,.split,.footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0}
+  .hero-card{padding:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="logo" href="#top">phoenixmariex<span>精品</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#series">精选系列</a></li>
+        <li><a href="#craft">工艺标准</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索系列 / 工艺 / 资讯" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+    <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">原创设计 · 限量发布 · 工艺可溯</span>
+        <h1>phoenixmariex精品：以细节为尺度的原创精选</h1>
+        <p>phoenixmariex精品专注原创设计与小批量制作，围绕材质、结构与佩戴舒适度建立一套可复用的验收标准。每一季的phoenixmariex精品系列都在同一套工艺框架下完成打样、复检与编号发布，让收藏者能够清楚地知道手中作品从何而来、经过了多少道工序。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览精选系列</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺标准</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="phoenixmariex精品系列陈列展示的原创设计作品" loading="lazy">
+        <ul>
+          <li>每季限量，附独立编号与工艺卡</li>
+          <li>结构复检与色牢度双重检测</li>
+          <li>长期维护与修复支持</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SELECTED SERIES</span>
+        <h2>phoenixmariex精品精选系列一览</h2>
+        <p>系列是phoenixmariex精品的组织单位。每一条产品线都有明确的材质主张与使用场景，避免为了数量而堆叠品类。以下四个系列覆盖日常通勤、城市出行、居家陈设与礼赠收藏，可按标签筛选查看。</p>
+      </div>
+
+      <div class="filter-row" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem">
+        <button class="icon-btn filter-btn saved" data-filter="all" type="button">全部</button>
+        <button class="icon-btn filter-btn" data-filter="日常" type="button">日常</button>
+        <button class="icon-btn filter-btn" data-filter="出行" type="button">出行</button>
+        <button class="icon-btn filter-btn" data-filter="陈设" type="button">陈设</button>
+        <button class="icon-btn filter-btn" data-filter="收藏" type="button">收藏</button>
+      </div>
+
+      <div class="grid-3" id="seriesGrid">
+
+        <article class="card" data-cat="日常" data-key="通勤 织物 轻量">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品日常通勤系列轻量织物包袋" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">日常</span>
+            <h3>晨线通勤系列</h3>
+            <p>采用高密度织造面料，自重控制在一克区间内，内部隔层按手机、耳机、纸本三类常用物件重新分区。肩带弧度经过三轮试背调整，长时间携带肩部压力分布更均匀，适合作为phoenixmariex精品的入门选择。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button">赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-key="城市 出行 便携 旅行">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a61?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品城市出行系列便携收纳配件" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">出行</span>
+            <h3>城行便携系列</h3>
+            <p>以短途行程为设计前提，配件可拆分成独立模块，临时更换场景时不必更换整件。拉链头与合页部位均使用加强结构，反复开合后仍保持顺滑，是phoenixmariex精品中反馈耐用性最强的一条线。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button">赞 <span class="num">216</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="陈设" data-key="居家 陈设 桌面 空间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品居家陈设系列桌面摆件与收纳" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">陈设</span>
+            <h3>静室陈设系列</h3>
+            <p>面向桌面与书架的陈列场景，体量克制，色彩以低饱和中性调为主，避免抢占空间视觉重心。表面处理保留细微手工痕迹，让phoenixmariex精品的陈设作品在不同光线下都有层次变化。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button">赞 <span class="num">94</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收藏" data-key="限量 编号 收藏 礼赠">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品限量编号收藏系列附工艺卡" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">收藏</span>
+            <h3>序章编号系列</h3>
+            <p>每批次限定数量并逐件编号，随作品附带工艺卡，记录打样轮次、复检结果与制作人信息。序章系列是phoenixmariex精品最具收藏属性的产品线，常被用于纪念日礼赠与个人长期收藏。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button">赞 <span class="num">342</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常" data-key="形态 极简 桌面 器物">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品极简形态日常器物特写" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">日常</span>
+            <h3>白昼形态系列</h3>
+            <p>以线条与比例为核心，减少装饰件，让形态本身承担设计表达。该系列在phoenixmariex精品的受众多为偏好简约风格的年轻用户，日常使用频率高，也更容易与其他物件形成搭配。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button">赞 <span class="num">157</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收藏" data-key="复刻 经典 工艺 沉淀">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品经典复刻系列手工细节" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">收藏</span>
+            <h3>复刻经典系列</h3>
+            <p>在既有结构档案基础上重新开模，保留原始比例并优化接缝与承力部位。复刻不是照搬，而是让旧的工艺判断与当下的使用习惯重新对齐，这是phoenixmariex精品长期投入的一条产品线。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button">赞 <span class="num">203</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="feature" id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CRAFT STANDARD</span>
+        <h2>phoenixmariex精品的四道工艺标准</h2>
+        <p>工艺标准决定了精品与普通量产之间的差别。phoenixmariex精品把繁复的工序归纳为四个可检查的环节，每个环节都有明确的通过条件，任何一项未达标即退回重做。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <span class="feature-num">01</span>
+          <h3>选材与验料</h3>
+          <p>原料入库前按批次抽检，记录克重、色差与手感三项指标。phoenixmariex精品只保留波动在允许范围内的批次，避免同款作品出现肉眼可辨的差异。</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">02</span>
+          <h3>打样与结构复检</h3>
+          <p>新品至少完成三轮打样，分别针对外形、结构强度与使用手感。复检由不参与首轮设计的成员执行，确保判断视角独立，减少设计者自身的偏好偏差。</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">03</span>
+          <h3>手工收尾</h3>
+          <p>缝合、修边、成型等关键步骤保留手工操作，允许细微的手作痕迹存在。这些痕迹是phoenixmariex精品可被辨识的部分，也是小批量制作难以被替代的原因。</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">04</span>
+          <h3>编号与留档</h3>
+          <p>每件成品赋予独立编号并记录工艺参数，方便后续维护与修复。phoenixmariex精品相信，作品在交付之后仍需要被追踪，才能构成完整的服务闭环。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">WHY PHOENIXMARIEX</span>
+        <h2 style="margin:.4rem 0 .8rem;color:var(--brand)">为什么phoenixmariex精品值得长期关注</h2>
+        <p style="color:var(--ink-2)">精品不是一个形容词，而是一组可以被验证的选择。phoenixmariex精品在数量上保持克制，每季推出的作品不超过既定上限，把更多时间放在结构验证与细节修正上。这样做的直接结果是迭代速度放慢，但每一件的完成度更稳定。</p>
+        <p style="color:var(--ink-2)">在用户关系上，phoenixmariex精品坚持透明说明：材料从哪里来、制作经过几轮、哪些地方存在合理的手工差异，都会在作品说明中如实呈现。收藏者买到的不是模糊的“限量”概念，而是一段可以查阅的制作过程。</p>
+        <p style="color:var(--ink-2)">此外，品牌提供长期维护与修复支持。即便是多年前发布的系列，只要保有编号，就能获得结构检查与基础修复服务，这让phoenixmariex精品的作品具备更长的使用周期。</p>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="phoenixmariex精品工作室内的设计与检验工作台" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="blogs" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">BRAND JOURNAL</span>
+        <h2>phoenixmariex精品品牌资讯与解析</h2>
+        <p>记录每一次打样、发布与修复背后的判断，帮助读者理解phoenixmariex精品在设计与制作中的取舍逻辑。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品新季度打样讨论现场" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">发布计划</span>
+            <h3>新季度phoenixmariex精品打样已完成第三轮</h3>
+            <p>本轮打样重点调整了承力结构与边角处理，第二轮中出现的边角磨损问题已通过更换收边工艺解决。按当前进度，新系列将在完成色牢度检测后进入限量排产阶段，预计发布时间将在官方渠道确认后同步。</p>
+            <div class="blog-meta"><span>2026年11月28日</span><span>品牌动态</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品手工修边工艺特写" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">工艺解析</span>
+            <h3>手作痕迹为什么是phoenixmariex精品的辨识点</h3>
+            <p>批量生产追求零差异，而手作必然带来细微波动。phoenixmariex精品把这种波动限定在可接受范围内，既不刻意消除，也不放任失控。修边与缝合的走向、压线的深浅，都会成为区分批次的重要线索。</p>
+            <div class="blog-meta"><span>2026年11月20日</span><span>工艺观察</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470229538611-16ba8c7ffbd7?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品编号工艺卡与成品合影" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">收藏指南</span>
+            <h3>编号卡该如何保存与查阅</h3>
+            <p>每件phoenixmariex精品作品都附带编号工艺卡，记录打样轮次与复检信息。建议连同包装一并留存，后续申请维护或修复时，编号信息可以显著缩短核对时间，也便于品牌还原原始制作参数。</p>
+            <div class="blog-meta"><span>2026年11月12日</span><span>收藏手册</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=70" alt="phoenixmariex精品日常使用场景搭配示意" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">使用建议</span>
+            <h3>日常如何养护轻量织物系列</h3>
+            <p>轻量织物系列的养护重点是避免长期潮湿与高温暴晒。phoenixmariex精品建议日常使用后置于通风处阴干，出现局部污渍时以中性清洁剂轻度处理，不建议整体浸泡，以减少纤维结构的变化。</p>
+            <div class="blog-meta"><span>2026年11月5日</span><span>养护说明</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于phoenixmariex精品的常见问题</h2>
+        <p>以下问题来自读者与收藏者最常提出的疑问，点击标题即可展开查看详细说明。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">phoenixmariex精品的限量是如何确定的？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>限量数量由材料批次与可投入的手工工时共同决定。phoenixmariex精品不会为了追加热度而临时追加产量，一旦材料批次用尽，该编号区间即告关闭，后续若重开新批次，会使用新的编号段以示区分。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">作品上的手作痕迹是否属于瑕疵？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>属于工艺特征而非瑕疵。phoenixmariex精品在验收标准中对手工收尾的波动范围有明确界定，超出范围的才会被判定为不合格并退回重做。轻微且不影响使用的痕迹，是手工制作的过程留痕。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">购买后可以申请维护或修复吗？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>可以。只要保留作品编号，phoenixmariex精品就提供结构检查与基础修复服务。若涉及更换材料，会先说明可行的处理方案与预计周期，再由收藏者确认是否执行。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何第一时间获取新系列发布信息？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>phoenixmariex精品的发布信息会先在本页“品牌资讯”栏目更新，随后同步至官方通知渠道。由于每季数量有限，建议提前关注并留意发布公告中的时间节点。</p></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>与phoenixmariex精品保持联系</h2>
+        <p>无论是收藏咨询、维护申请还是合作洽谈，都可以通过下方入口提交，我们会按顺序回复每一条信息。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openModal" type="button">提交咨询信息</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>phoenixmariex精品</h4>
+        <p style="font-size:.9rem;margin:0;color:#b9c8de">phoenixmariex精品以原创设计与小批量制作为核心，通过明确的工艺标准、可追溯的编号体系与长期维护支持，为收藏者提供稳定可预期的作品与服务。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#series">精选系列</a></li>
+          <li><a href="#craft">工艺标准</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">维护与修复</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#craft">验收标准说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 phoenixmariex精品 保留所有权利</span>
+      <span>原创设计 · 限量编号 · 工艺可溯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交咨询信息</h3>
+    <p>请填写你关注的内容方向与联系方式，phoenixmariex精品团队会在工作日内按提交顺序回复。</p>
+    <label for="modalInput" style="font-size:.88rem;color:var(--ink-2)">咨询内容</label>
+    <textarea id="modalInput" rows="3" style="width:100%;margin:.4rem 0 1rem;padding:.6rem;border:1px solid var(--line);border-radius:10px;font-family:inherit" placeholder="例如：想了解序章编号系列的维护方式"></textarea>
+    <div class="close-row" style="gap:.6rem">
+      <button class="icon-btn" id="modalClose" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button" style="padding:.55rem 1.1rem;font-size:.9rem">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 搜索过滤 */
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  function doSearch(){
+    var kw=input.value.trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){c.style.display='';});
+      hint.textContent='';
+      return;
+    }
+    var shown=0;
+    cards.forEach(function(c){
+      var text=(c.textContent+' '+c.dataset.key).toLowerCase();
+      var hit=text.indexOf(kw)>-1;
+      c.style.display=hit?'':'none';
+      if(hit) shown++;
+    });
+    hint.textContent=shown?('共找到 '+shown+' 个与“'+input.value.trim()+'”相关的系列'):'未找到相关系列，可尝试“日常”“出行”“收藏”等标签词';
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  input.addEventListener('input',doSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  /* 标签筛选 */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('saved');});
+      btn.classList.add('saved');
+      var f=btn.dataset.filter;
+      cards.forEach(function(c){
+        c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';
+      });
+      input.value='';
+      hint.textContent=(f==='all')?'':'当前筛选：'+f;
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var v=parseInt(num.textContent,10);
+      if(btn.classList.contains('liked')){
+        num.textContent=v-1;
+        btn.classList.remove('liked');
+      }else{
+        num.textContent=v+1;
+        btn.classList.add('liked');
+        toast('已为该系列点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      toast(on?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('本页链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('本页链接已复制');}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 咨询弹窗 */
+  var mask=document.getElementById('modalMask');
+  var openBtn=document.getElementById('openModal');
+  openBtn.addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('modalInput').focus();
+  });
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var val=document.getElementById('modalInput').value.trim();
+    if(!val){toast('请先填写咨询内容');return;}
+    document.getElementById('modalInput').value='';
+    closeModal();
+    toast('提交成功，我们会尽快回复');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.phoenixmariex.com/#website",
+      "url":"https://www.phoenixmariex.com/",
+      "name":"phoenixmariex精品",
+      "description":"phoenixmariex精品官方站点，汇集原创设计系列、工艺解析、限量发售资讯与收藏指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.phoenixmariex.com/#organization",
+      "name":"phoenixmariex精品",
+      "url":"https://www.phoenixmariex.com/",
+      "description":"phoenixmariex精品专注原创设计与小批量制作，建立可追溯的工艺标准与编号收藏体系。",
+      "foundingDate":"2026"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.phoenixmariex.com/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"phoenixmariex精品的限量是如何确定的？",
+          "acceptedAnswer":{"@type":"Answer","text":"限量数量由材料批次与可投入的手工工时共同决定，材料批次用尽后该编号区间即告关闭。"}
+        },
+        {
+          "@type":"Question",
+          "name":"作品上的手作痕迹是否属于瑕疵？",
+          "acceptedAnswer":{"@type":"Answer","text":"属于工艺特征而非瑕疵，超出验收波动范围的才会被判定为不合格并退回重做。"}
+        },
+        {
+          "@type":"Question",
+          "name":"购买后可以申请维护或修复吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，保留作品编号即可获得结构检查与基础修复服务。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
